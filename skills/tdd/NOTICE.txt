@@ -1,0 +1,7 @@
+TDD Skill
+Copyright 2026 Jonathan M. Reid
+
+skills/tdd/SKILL.md is adapted from Lada Kesseler's TDD skill:
+https://github.com/lexler/skill-factory/blob/main/output_skills/testing/tdd/SKILL.md
+skills/tdd/references/zombies.md is copied unchanged from the same skill.
+Both are licensed under the Apache License, Version 2.0.
