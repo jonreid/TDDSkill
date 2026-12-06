@@ -4,7 +4,7 @@ description: Test-driven development process. Use whenever adding or changing co
 license: Apache-2.0
 metadata:
   author: Jon Reid
-  version: "1.0"
+  version: "1.1-beta"
 ---
 
 # Test-Driven Development Process
