@@ -16,7 +16,7 @@ TDD is a design technique: design emerges from usage, not speculation. Make it w
 
 If a requirement or requested design seems wrong or unclear, STOP.
 
-"Run tests" means the fastest subset that covers the change (e.g. the current test file). Run the full suite before every commit.
+"Run tests" means the fastest subset that covers the change (e.g. the current test file). Run the full suite before every commit, unless a commit hook already runs it.
 
 Terms for a new test that passes on first run:
 - **Forced green**: unavoidable. The language forced earlier code to implement this path too. Rare; plan to avoid it. Only valid if declared on the [TEST] comment during planning.
