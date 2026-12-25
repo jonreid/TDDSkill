@@ -81,7 +81,7 @@ Without this line in your global AGENTS.md or CLAUDE.md, your agent may show the
 
 ## See Also
 
-- [Discovery Tree Skill](https://github.com/jonreid/DiscoveryTreeSkill): Instead of a flat to-do list, see your work as a tree. Break tasks into subtrees only as you discover what they need, and see at a glance what’s done, in progress, or blocked.
+- [Discovery Tree Skill](https://github.com/jonreid/DiscoveryTreeSkill): Instead of a flat to-do list, see your work as a tree. Break tasks into subtasks (and sub-subtasks) only as you discover what they need, and see at a glance what’s done, in progress, or blocked.
 
 ## About the Author
 
