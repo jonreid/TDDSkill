@@ -44,7 +44,7 @@ Even in auto mode, it stops for unexpected red, accidental green, or a requireme
 
 ## Installation
 
-Using the [skills CLI](https://github.com/vercel-labs/skills), which works with Claude Code, Codex, Cursor, and other agents:
+Easiest: use the [skills CLI](https://github.com/vercel-labs/skills), which works with Claude Code, Codex, Cursor, and many other agents:
 
 ```
 npx skills add jonreid/TDDSkill
@@ -52,7 +52,7 @@ npx skills add jonreid/TDDSkill
 
 This installs into your current project. Add `-g` to make it available across all projects.
 
-Or clone this repo and symlink the skill into your agent’s skills folder. For Claude Code:
+Alternatively, you can clone this repo and symlink the skill into your agent’s skills folder. For example, for Claude Code:
 
 ```
 git clone https://github.com/jonreid/TDDSkill.git
